@@ -24,3 +24,4 @@
 - DosBox
 - Vice
 - Stella
+https://emulation.gametechwiki.com/index.php/Linux_guide_for_emulators#Distro-agnostic_packages
