@@ -2,7 +2,7 @@
 - mGBA
 - Snes9x
 - bsnes
-- Parallel Launcher
+- RMG
 - ares
 - Flycast
 
@@ -12,7 +12,6 @@
 - BlastEm
 
 ## Maybe get to if requested
-- RMG
 - simple64
 - Mednaffe
 - GBE+
@@ -24,4 +23,5 @@
 - DosBox
 - Vice
 - Stella
+- Parallel Launcher
 https://emulation.gametechwiki.com/index.php/Linux_guide_for_emulators#Distro-agnostic_packages
