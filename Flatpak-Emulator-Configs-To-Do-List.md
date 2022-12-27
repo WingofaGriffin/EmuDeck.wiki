@@ -1,12 +1,13 @@
-## To Do:
+## In Progress:
 - mGBA
-- Snes9x
-- bsnes
 - RMG
-- ares
+- MelonDS
 - Flycast
 
-## Waiting for Upstream Fixes from Valve/Flatpak
+## To Do:
+- Snes9x
+- bsnes
+- ares
 - SameBoy
 - Nestopia
 - BlastEm
@@ -24,4 +25,12 @@
 - Vice
 - Stella
 - Parallel Launcher
+- FS-UAE
+- Basilisk II
+- Virtual XT
+- Fightcade
+- OpenMSX
+- Teo
+- 86Box
+
 https://emulation.gametechwiki.com/index.php/Linux_guide_for_emulators#Distro-agnostic_packages
