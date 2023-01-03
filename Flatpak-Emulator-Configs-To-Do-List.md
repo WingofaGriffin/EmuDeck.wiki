@@ -1,8 +1,8 @@
 ## In Progress:
-- mGBA
-- RMG
-- MelonDS
-- Flycast
+- mGBA in review
+- RMG in beta
+- MelonDS in review
+- Flycast drafted
 
 ## To Do:
 - Snes9x
@@ -34,3 +34,5 @@
 - 86Box
 
 https://emulation.gametechwiki.com/index.php/Linux_guide_for_emulators#Distro-agnostic_packages
+
+https://gist.github.com/rawdatafeel/9873683285d68025846424adfd5c4296
