@@ -11,6 +11,7 @@
 - SameBoy
 - Nestopia
 - BlastEm
+- Punes
 
 ## Maybe get to if requested
 - simple64
