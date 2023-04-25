@@ -1,8 +1,8 @@
 ## In Progress:
-- mGBA in review
-- RMG in beta
-- MelonDS in review
 - Flycast drafted
+- Greenlight
+- Townsemu
+- Ruffle
 
 ## To Do:
 - Snes9x
@@ -30,6 +30,7 @@
 - Basilisk II
 - Virtual XT
 - Fightcade
+- Slippi
 - OpenMSX
 - Teo
 - 86Box
