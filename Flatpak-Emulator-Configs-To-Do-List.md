@@ -3,6 +3,7 @@
 - Greenlight
 - Townsemu
 - Ruffle
+- pcloud mega synology backblaze seafile cozy owncloud mega
 
 ## To Do:
 - Snes9x
