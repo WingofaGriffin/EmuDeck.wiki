@@ -3,10 +3,11 @@
 - Greenlight
 - Townsemu
 - Ruffle
-- pcloud mega synology backblaze seafile cozy owncloud mega
+- pcloud mega
 
 ## To Do:
 - Snes9x
+- big p emu
 - bsnes
 - ares
 - SameBoy
