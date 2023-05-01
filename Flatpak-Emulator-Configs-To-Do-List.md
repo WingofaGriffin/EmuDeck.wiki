@@ -4,6 +4,8 @@
 - Townsemu
 - Ruffle
 - pcloud mega
+- shadow
+- antstream
 
 ## To Do:
 - Snes9x
