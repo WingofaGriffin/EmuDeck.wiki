@@ -1,21 +1,17 @@
 ## In Progress:
-- Flycast drafted
-- Greenlight
-- Townsemu
-- Ruffle
-- pcloud mega
-- shadow
-- antstream
+- Supermodel
+- BigPEmu
+- Hyspeus Singe
 
 ## To Do:
+- Townsemu
+- Ruffle
 - Snes9x
-- big p emu
-- bsnes
-- ares
 - SameBoy
 - Nestopia
 - BlastEm
 - Punes
+- antstream
 
 ## Maybe get to if requested
 - simple64
