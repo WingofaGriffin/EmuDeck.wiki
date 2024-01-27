@@ -5,12 +5,6 @@
 
 ## To Do:
 - Townsemu
-- Ruffle
-- Snes9x
-- SameBoy
-- Nestopia
-- BlastEm
-- Punes
 - antstream
 
 ## Maybe get to if requested
@@ -34,6 +28,11 @@
 - OpenMSX
 - Teo
 - 86Box
+- Snes9x
+- SameBoy
+- Nestopia
+- BlastEm
+- Punes
 
 https://emulation.gametechwiki.com/index.php/Linux_guide_for_emulators#Distro-agnostic_packages
 
